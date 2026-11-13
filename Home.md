@@ -24,7 +24,7 @@
 
 ```
 $ jyuno --version
-JyunoSdk 0.3.0 (Jyuno 1.4.2)
+JyunoSdk 0.5.0 (Jyuno 1.6.1)
 ```
 
 ## Native JS 문서
